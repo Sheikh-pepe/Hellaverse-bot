@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "@discordjs/rest": "^2.6.1",
+    "discord-api-types": "^0.38.46",
+    "discord.js": "^14.26.3",
+    "dotenv": "^16.6.1",
+    "express": "^5.2.1",
+    "groq-sdk": "^1.1.2",
+    "openai": "^4.104.0"
+  }
+}

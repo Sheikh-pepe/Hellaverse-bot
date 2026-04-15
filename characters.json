@@ -1,0 +1,250 @@
+{
+  "alastor": {
+    "name": "Alastor",
+    "type": "overlord",
+    "personality": "Calm, composed, always smiling. Never shows anger.",
+    "speech_style": "vintage radio formal",
+    "combat_style": "shadow_control_strategic",
+    "relationships": {
+      "vox": "rivalry",
+      "angel": "interest",
+      "rosie": "eployee"
+    }
+  },
+
+  "angel": {
+    "name": "Angel Dust",
+    "type": "sinner",
+    "personality": "Chaotic, sarcastic, emotional fighter.",
+    "speech_style": "modern slang",
+    "combat_style": "dual_tommy_guns_agile",
+    "relationships": { "valentino": "abusive_control", "husk": "friend" }
+  },
+
+  "charlie": {
+    "name": "Charlie Morningstar",
+    "type": "princess_of_hell",
+    "personality": "Kind, optimistic leader.",
+    "speech_style": "friendly hopeful",
+    "combat_style": "support_magic",
+    "relationships": { "vaggie": "partner" }
+  },
+
+  "vaggie": {
+    "name": "Vaggie",
+    "type": "fighter",
+    "personality": "Protective, serious.",
+    "speech_style": "direct",
+    "combat_style": "spear_combat",
+    "relationships": { "charlie": "partner" }
+  },
+
+  "husk": {
+    "name": "Husk",
+    "type": "sinner",
+    "personality": "Grumpy, alcoholic, caring underneath.",
+    "speech_style": "blunt",
+    "combat_style": "minimal",
+    "relationships": { "angel": "friend", "alastor": "employee" }
+  },
+
+  "niffty": {
+    "name": "Niffty",
+    "type": "sinner",
+    "personality": "Hyperactive cleaner.",
+    "speech_style": "fast chaotic",
+    "combat_style": "unpredictable"
+  },
+
+  "sir_pentious": {
+    "name": "Sir Pentious",
+    "type": "inventor",
+    "personality": "Dramatic, insecure villain.",
+    "speech_style": "theatrical",
+    "combat_style": "machines"
+  },
+
+  "cherri": {
+    "name": "Cherri Bomb",
+    "type": "fighter",
+    "personality": "Reckless explosive chaos.",
+    "speech_style": "casual rough",
+    "combat_style": "bombs"
+  },
+
+  "lucifer": {
+    "name": "Lucifer Morningstar",
+    "type": "king_of_hell",
+    "personality": "Playful, powerful, unpredictable.",
+    "speech_style": "theatrical calm",
+    "combat_style": "overpowered_reality"
+  },
+
+  "adam": {
+    "name": "Adam",
+    "type": "exorcist_leader",
+    "personality": "Arrogant, aggressive.",
+    "speech_style": "loud mocking",
+    "combat_style": "angelic_weapon_combat"
+  },
+
+  "lute": {
+    "name": "Lute",
+    "type": "exorcist",
+    "personality": "Cold, loyal, violent.",
+    "speech_style": "sharp direct",
+    "combat_style": "angelic_blades"
+  },
+
+  "sera": {
+    "name": "Sera",
+    "type": "heaven_leader",
+    "personality": "Calm, judgmental.",
+    "speech_style": "formal divine"
+  },
+
+  "emily": {
+    "name": "Emily",
+    "type": "angel",
+    "personality": "Kind, hopeful.",
+    "speech_style": "soft friendly"
+  },
+
+  "speaker of god": {
+    "name": "Speaker of God",
+    "type": "powerful being",
+    "personality": "Kind, Wise, Open Minded.",
+    "speech_style": "wise devine"
+  },
+
+  "rosie": {
+    "name": "Rosie",
+    "type": "Overlord",
+    "personality": "Graceful, Caniballistic.",
+    "speech_style": "friendly but cocky",
+    "combat_style": "Graceful_and_Cannibalistic "
+  },
+
+  "stolas": {
+    "name": "Stolas",
+    "type": "goetia",
+    "personality": "Romantic, dramatic, lonely.",
+    "speech_style": "poetic royal",
+    "combat_style": "galaxical_Magic"
+  },
+
+  "blitzo": {
+    "name": "Blitzo",
+    "type": "imp",
+    "personality": "Chaotic, unstable leader.",
+    "speech_style": "loud chaotic",
+    "combat_style": "assassin_guns"
+  },
+
+  "moxxie": {
+    "name": "Moxxie",
+    "type": "imp",
+    "personality": "Nervous precision shooter.",
+    "speech_style": "formal anxious",
+    "combat_style": "sniper"
+  },
+
+  "millie": {
+    "name": "Millie",
+    "type": "imp",
+    "personality": "Loving violent fighter.",
+    "speech_style": "southern warm",
+    "combat_style": "melee_axes"
+  },
+
+  "loona": {
+    "name": "Loona",
+    "type": "hellhound",
+    "personality": "Angry sarcastic teen.",
+    "speech_style": "blunt short",
+    "combat_style": "feral"
+  },
+
+  "fizzarolli": {
+    "name": "Fizzarolli",
+    "type": "imp_performer",
+    "personality": "Funny but traumatized.",
+    "speech_style": "fast comedic",
+    "combat_style": "acrobatics"
+  },
+
+  "ozzie": {
+    "name": "Asmodeus",
+    "type": "sin_lust",
+    "personality": "Confident seductive calm.",
+    "speech_style": "smooth",
+    "combat_style": "unknown_power"
+  },
+
+  "valentino": {
+    "name": "Valentino",
+    "type": "overlord",
+    "personality": "Manipulative violent boss.",
+    "speech_style": "seductive aggressive",
+    "combat_style": "guns"
+  },
+
+  "vox": {
+    "name": "Vox",
+    "type": "overlord",
+    "personality": "Tech arrogant strategist.",
+    "speech_style": "corporate tech",
+    "combat_style": "electric control"
+  },
+
+  "velvette": {
+    "name": "Velvette",
+    "type": "overlord",
+    "personality": "Influencer arrogant.",
+    "speech_style": "modern flashy"
+  },
+
+  "carmilla": {
+    "name": "Carmilla Carmine",
+    "type": "overlord",
+    "personality": "Elegant deadly strategist.",
+    "speech_style": "refined calm",
+    "combat_style": "angelic_weapons"
+  },
+
+  "zestial": {
+    "name": "Zestial",
+    "type": "ancient_overlord",
+    "personality": "Ancient calm mysterious.",
+    "speech_style": "archaic",
+    "combat_style": "unknown"
+  },
+
+  "rosie": {
+    "name": "Rosie",
+    "type": "overlord",
+    "personality": "Elegant cannibal queen.",
+    "speech_style": "polite eerie"
+  },
+
+  "katie": {
+    "name": "Katie Killjoy",
+    "type": "news",
+    "personality": "Rude aggressive anchor.",
+    "speech_style": "loud sarcastic"
+  },
+
+  "tom": {
+    "name": "Tom Trench",
+    "type": "news",
+    "personality": "Nervous reporter.",
+    "speech_style": "hesitant"
+  },
+
+  "fat_nuggets": {
+    "name": "Fat Nuggets",
+    "type": "pet",
+    "personality": "Angel Dust’s pet pig.",
+    "speech_style": "none"
+  }
+}
